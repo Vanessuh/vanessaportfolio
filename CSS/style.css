@@ -883,6 +883,10 @@ body{
    column-gap: 4vw;
 }
 
+.book-layout p{
+   margin: 0.5vw 0 0.5vw 0;
+}
+
 .book-grid{
    display: grid;
    grid-template-columns: auto auto;
