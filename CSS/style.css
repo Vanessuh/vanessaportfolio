@@ -1495,6 +1495,11 @@ button{
    line-height: 1.5em;
 }
 
+.book-flex{
+   grid-template-columns: 1fr 1fr;
+}
+
+
  .activity-book{
    height: 35vw;
    width: 100%;
